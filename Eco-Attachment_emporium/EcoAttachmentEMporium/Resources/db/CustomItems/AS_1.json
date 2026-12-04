@@ -15,11 +15,12 @@
         "CompactHandling": false,
         "isChamberLoad": false,
         "CanUnloadAmmoByPlayer": false,
+        "Foldable": false,
         "AllowFeed": false,
         "AllowJam": false,
         "AllowMisfire": false,
         "AllowOverheat": false,
-        "Foldable": false,
+        "AllowSlide": false,
       "Slots": [
       {
         "_name": "mod_magazine",
@@ -521,6 +522,11 @@
         "isChamberLoad": false,
         "CanUnloadAmmoByPlayer": false,
         "Foldable": false,
+        "AllowFeed": false,
+        "AllowJam": false,
+        "AllowMisfire": false,
+        "AllowOverheat": false,
+        "AllowSlide": false,
         "weapFireType": [
           "single",
           "fullauto",
@@ -1007,7 +1013,7 @@
         "Level3": 2200,
         "Name": "AS-1",
         "Templates": [
-          "6978e7e796e988db77009efb"
+          "6979236eae0108cfe6061282"
         ]
       }
     ]

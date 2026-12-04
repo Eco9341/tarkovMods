@@ -1099,7 +1099,7 @@
             ]
         },
         {
-            "key": "Mods/AR_15_Receivers/bcm_receiver_pax.bundle",
+            "key": "Mods/AR_15_Receivers/receiver_ar15_bcm_mk2_pax.bundle",
             "dependencyKeys": [
                 "shaders",
                 "cubemaps",
@@ -5170,6 +5170,141 @@
             "dependencyKeys": [
                 "shaders",
                 "cubemaps"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/axon_textures.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/axon_pad_black.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/axon_pad_fde.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/axon_dbal_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/axon_ls321_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/axon_peq15_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/axon_perst3_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/axon_raptar_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/axon_salhup_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/nobuhiro_pad.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/nobuhiro_pad_fde.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/nobuhiro_dbal_a4_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/nobuhiro_ls321_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/nobuhiro_peq15_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/nobuhiro_perst3_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/nobuhiro_raptar_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Lasers/nobuhiro_salhup_wire.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Lasers/axon_textures.bundle"
             ]
         }
     ]

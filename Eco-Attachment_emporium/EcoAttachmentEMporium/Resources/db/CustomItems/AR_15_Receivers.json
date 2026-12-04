@@ -5,7 +5,7 @@
     "handbookParentId": "5b5f764186f77447ec5d7714",
     "overrideProperties": {
       "Prefab": {
-        "path": "Mods/AR_15_Receivers/bcm_receiver_pax.bundle",
+        "path": "Mods/AR_15_Receivers/receiver_ar15_bcm_mk2_pax.bundle",
         "rcid": ""
       },
       "Ergonomics": 11,

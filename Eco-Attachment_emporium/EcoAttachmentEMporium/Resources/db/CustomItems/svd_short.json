@@ -314,7 +314,8 @@
       "Prefab": {
         "path": "Mods/SVD_Short/svd_short_silencer.bundle",
         "rcid": ""
-      }
+      },
+      "ExtraSizeLeft": 2
     },
     "locales": {
       "en": {
