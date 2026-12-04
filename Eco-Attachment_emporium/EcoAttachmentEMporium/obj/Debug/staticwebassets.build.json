@@ -1,12 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "0UElowqe8rg6u0Th4+4Wl/UHw2+Fr/kfTQXjCFwtiG8=",
-  "Source": "Eco-Attachment-Emporium",
-  "BasePath": "_content/Eco-Attachment-Emporium",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": [],
-  "Endpoints": []
-}
+{"Version":1,"Hash":"LBUOQB2J0Vr8kUsWR+rn8u1R9wNPA5uRIYX8iFhApHs=","Source":"Eco-Attachment-Emporium","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}

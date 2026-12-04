@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "4NLD1qCF6uc=",
+  "dgSpecHash": "8jZ5jnhxaIA=",
   "success": true,
-  "projectFilePath": "C:\\SPT 4.1\\MOD_DEV\\Eco-Attachment-Emporium\\tarkovMods\\Eco-Attachment_emporium\\EcoAttachmentEMporium\\EcoAttachmentEMporium.csproj",
+  "projectFilePath": "C:\\SPT 4.1\\MOD_DEV\\tarkovMods\\Eco-Attachment_emporium\\EcoAttachmentEMporium\\EcoAttachmentEMporium.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\mastr\\.nuget\\packages\\fastcloner\\3.5.5\\fastcloner.3.5.5.nupkg.sha512",
     "C:\\Users\\mastr\\.nuget\\packages\\harmonyx\\2.16.1\\harmonyx.2.16.1.nupkg.sha512",
